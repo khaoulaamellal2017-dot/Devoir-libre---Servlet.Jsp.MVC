@@ -1,0 +1,29 @@
+ Database: `tp5_contacts`
+--
+CREATE DATABASE IF NOT EXISTS `tp5_contacts` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
+USE `tp5_contacts`;
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `contact`
+--
+
+CREATE TABLE `contact` (
+  `ID_CONTACT` int(11) NOT NULL,
+  `FIRSTNAME` varchar(255) DEFAULT NULL,
+  `LASTNAME` varchar(255) DEFAULT NULL,
+  `EMAIL` varchar(255) DEFAULT NULL,
+  `PHONE` varchar(255) DEFAULT NULL,
+  `ADDRESS` varchar(255) DEFAULT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `contact`
+--
+
+INSERT INTO `contact` (`ID_CONTACT`, `FIRSTNAME`, `LASTNAME`, `EMAIL`, `PHONE`, `ADDRESS`) VALUES
+(1, 'khaoula', 'amellal', 'khaoula.amellal@gmail.com', '0622222222', 'casablanca, Maroc'),
+(2, 'wiam', 'amellal', 'wiam.amellal@gmail.com', '076669655', 'marrakech, Maroc'),
+(3, 'salim', 'morghir', 'salim.morghir@gmail.com', '0788888888', 'tanger, Maroc'),
+(4, 'sofia', 'aitsalem', 'sofia.aitsalem@gmail.com', '0644556677', 'safi, Maroc');
